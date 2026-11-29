@@ -5,7 +5,7 @@
 # renews.me. Migrations run in the container entrypoint before gunicorn starts.
 set -euo pipefail
 
-SERVER=${DEPLOY_SERVER:-deploy@198.98.52.9}
+SERVER=${DEPLOY_SERVER:-deploy@185.233.44.60}
 DIR=${DEPLOY_DIR:-/srv/renews}
 EDGE_DIR=${EDGE_DIR:-/srv/artai}  # the gallery: its Caddy owns ports 80/443
 SHA=${1:-}
